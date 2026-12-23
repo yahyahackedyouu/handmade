@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yahyahackedyouu.github.io/handmade/sitemap.xml

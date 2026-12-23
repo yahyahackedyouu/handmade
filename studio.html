@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Human-Made Studio — Stamp your work free · HANDMADE</title>
+  <meta name="description" content="A free, private, browser-only studio that stamps your art, memes or photos with a wobbly HANDMADE seal, serial number and credit line. No uploads. No wallet. No catch.">
+  <meta name="theme-color" content="#f5ebdd">
+  <link rel="canonical" href="https://yahyahackedyouu.github.io/handmade/studio.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="The Human-Made Studio — stamp your work free">
+  <meta property="og:description" content="Upload your work, slap a wobbly HANDMADE seal on it, download and post. Your file never leaves your browser.">
+  <meta property="og:image" content="https://yahyahackedyouu.github.io/handmade/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/brand/handmade-token-64.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#studio">Skip to the Studio</a>
+<header class="topbar">
+  <div class="container topbar-inner">
+    <a class="brand" href="index.html" aria-label="HANDMADE home"><img src="assets/brand/handmade-thumb-256.png" alt="" width="46" height="46"><span class="brand-text">HANDMADE</span></a>
+    <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav">MENU</button>
+    <nav class="nav" id="site-nav" aria-label="Primary">
+      <a href="manifesto.html">Manifesto</a><a href="studio.html">Studio</a><a href="registry.html">Registry</a><a href="launch.html">Launch plan</a><a href="transparency.html">Transparency</a><a class="nav-cta" href="#studio-form">Stamp your work →</a>
+    </nav>
+  </div>
+</header>
+
+<main id="studio">
+  <section class="page-hero" style="padding-bottom:26px;">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">← HANDMADE</a> / STUDIO</div>
+      <div class="eyebrow orange">FREE · PRIVATE · NO WALLET NEEDED</div>
+      <h1 style="max-width:980px;">Slap a wobbly seal<br>on your own work.</h1>
+      <p class="lead">Upload an image, pick a stamp, add your name, download and post it. <strong>Your file never leaves your browser.</strong> No account. No uploads. No watermark fee. No catch.</p>
+    </div>
+  </section>
+
+  <div class="container studio-layout" id="studio-form">
+    <!-- WORKSPACE -->
+    <section class="studio-workspace" aria-label="Image preview">
+      <div class="preview-stage" id="preview-stage">
+        <canvas id="studio-canvas" width="1200" height="1200" aria-label="Preview of your image with the HANDMADE stamp applied"></canvas>
+      </div>
+      <input type="file" id="file-input" accept="image/png,image/jpeg,image/webp,image/gif,image/avif" hidden>
+      <div class="dropzone" id="dropzone">
+        <p><strong>Drop an image here</strong> or pick a file from your device.</p>
+        <div class="btns">
+          <button class="btn btn-small btn-primary" type="button" id="btn-upload">Upload image</button>
+          <button class="btn btn-small btn-outline" type="button" id="btn-blank">Use sketchbook page</button>
+          <button class="btn btn-small btn-outline" type="button" id="btn-remove" hidden>Remove image</button>
+        </div>
+        <p class="tiny muted" style="margin:10px 0 0;">PNG, JPG, WebP, GIF or AVIF · stays on your device · nothing is uploaded or stored by us.</p>
+      </div>
+      <p class="doc-meta" id="preview-meta" style="margin:12px 4px 0;">Sketchbook starter page · 1200 × 1200 px</p>
+    </section>
+
+    <!-- CONTROLS -->
+    <aside class="studio-controls" aria-label="Stamp controls">
+      <h2 style="font-size:30px;margin-bottom:12px;">Your stamp</h2>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="sel-style">Seal style</label>
+          <select id="sel-style">
+            <option value="round">Round seal</option>
+            <option value="zine">Zine label</option>
+            <option value="sticker">Sticker</option>
+            <option value="strip">Paper caption strip</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="sel-placement">Placement</label>
+          <select id="sel-placement">
+            <option value="br">Bottom right</option>
+            <option value="bl">Bottom left</option>
+            <option value="tr">Top right</option>
+            <option value="tl">Top left</option>
+            <option value="center">Center</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="inp-caption">Caption on the stamp</label>
+        <input type="text" id="inp-caption" maxlength="72" value="made by a person who will answer for it" autocomplete="off">
+        <div class="hint">Keep it short. Self-deprecating is encouraged.</div>
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="inp-creator">Credit line (optional)</label>
+          <input type="text" id="inp-creator" maxlength="40" placeholder="your name / @handle" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="inp-serial">Serial (optional)</label>
+          <input type="text" id="inp-serial" maxlength="18" placeholder="auto from file hash" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="field">
+        <span class="label">Ink color</span>
+        <div class="swatches" role="radiogroup" aria-label="Stamp ink color">
+          <label class="swatch"><input type="radio" name="ink" value="ink" checked><i style="background:#171411"></i>Ink</label>
+          <label class="swatch"><input type="radio" name="ink" value="orange"><i style="background:#ff5c35"></i>Orange</label>
+          <label class="swatch"><input type="radio" name="ink" value="blue"><i style="background:#2b50ff"></i>Blue</label>
+          <label class="swatch"><input type="radio" name="ink" value="white"><i style="background:#fff7ea"></i>Paper white</label>
+          <label class="swatch"><input type="radio" name="ink" value="yellow"><i style="background:#ffe45c"></i>Yellow</label>
+        </div>
+        <div class="hint">On dark photos, try Paper white or Yellow. The caption strip stays readable either way.</div>
+      </div>
+
+      <div class="field">
+        <label for="inp-scale">Stamp size · <span id="scale-value">100%</span></label>
+        <input type="range" id="inp-scale" min="55" max="145" step="5" value="100">
+      </div>
+
+      <div class="action-stack">
+        <button class="btn btn-primary" type="button" id="btn-download">↓ Download stamped PNG</button>
+        <div class="studio-share">
+          <div class="row">
+            <button class="btn btn-small btn-outline" type="button" id="btn-share-x">Share on X</button>
+            <button class="btn btn-small btn-outline" type="button" id="btn-share-farcaster">Farcaster</button>
+            <button class="btn btn-small btn-outline" type="button" id="btn-copy-caption">Copy caption</button>
+            <button class="btn btn-small btn-outline" type="button" id="btn-share-device">Device share</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="studio-hash">
+        <div><strong>SERIAL:</strong> <span id="serial-display">HM-UNFILED</span></div>
+        <div><strong>SHA-256 OF ORIGINAL FILE:</strong><br><span id="hash-display">Upload an original image to compute a local content hash. (No server involved.)</span></div>
+      </div>
+
+      <div class="studio-register">
+        <details>
+          <summary>Optional: sign the public Registry</summary>
+          <div style="padding-top:12px;">
+            <p>Adds a timestamped authorship pledge to the HANDMADE Authorship Registry. It records your wallet address, your content hash, and your words. <strong>It does not prove authorship, file possession, or that no AI was used.</strong> There is no protocol fee, but you pay Base Sepolia testnet gas today. Entries are public forever on-chain; don’t include personal secrets. <strong>First attestation for a hash wins</strong> and cannot be edited or overwritten — revoking does not free the hash. Register before posting if squatting matters to you.</p>
+            <div class="testnet-warning" id="reg-network-label">Testnet mode: Base Sepolia. Test ETH only — no real money, no real value. Use a fresh test wallet. Never connect a wallet that holds real funds.</div>
+            <div class="field">
+              <label for="reg-title">Work title <span class="muted">(1–80 bytes)</span></label>
+              <input type="text" id="reg-title" maxlength="80" placeholder="e.g. Thumb self-portrait, 2026">
+            </div>
+            <div class="field">
+              <label for="reg-medium">Medium <span class="muted">(1–32 bytes)</span></label>
+              <input type="text" id="reg-medium" maxlength="32" placeholder="e.g. ink on receipt">
+            </div>
+            <div class="field">
+              <label for="reg-statement">Your pledge <span class="muted">(1–280 bytes)</span></label>
+              <textarea id="reg-statement" maxlength="280">I made the creative decisions behind this work and I stand by it. Tools are tools; the taste and the mistakes are mine.</textarea>
+            </div>
+            <button class="btn btn-small btn-primary" type="button" id="btn-register" disabled>Register on testnet</button>
+            <div class="registry-status pending" id="reg-status" role="status" aria-live="polite">Upload your original image file to enable Registry signing.</div>
+          </div>
+        </details>
+      </div>
+    </aside>
+  </div>
+
+  <section class="section-tight" style="border-top:3px solid var(--ink);background:var(--paper-2);">
+    <div class="container">
+      <div class="grid-3">
+        <div class="card flat" style="background:var(--paper-3);">
+          <div class="kicker">PRIVACY</div>
+          <h3>It never leaves your browser.</h3>
+          <p>The image file is read locally with the File API and drawn on an HTML canvas. There is no upload endpoint and no account. The page loads fonts/scripts from this site and calls an aggregate page-view counter (no cookies); if you open or sign the Registry it also calls a public RPC. Those providers see standard request metadata such as IP address, but never your image.</p>
+        </div>
+        <div class="card flat" style="background:var(--paper-3);">
+          <div class="kicker">THE HASH</div>
+          <h3>What the SHA-256 is for.</h3>
+          <p>We compute a SHA-256 fingerprint of your original, unmodified file locally so the same exact file can be referenced in the public Registry. Any re-encode, crop or metadata change alters the hash, so keep the original if you want to verify later. It is not a copyright registration, an NFT, or proof that you made something.</p>
+        </div>
+        <div class="card flat" style="background:var(--paper-3);">
+          <div class="kicker">THE HONEST CATCH</div>
+          <h3>There isn’t one. Go make something.</h3>
+          <p>No sign-up, no email, no token required, no “connect wallet to download.” If you like the stamp, post it. If you like the idea, check out the <a href="launch.html">planned fair launch</a>. If you don’t, the stamp is still yours.</p>
+        </div>
+      </div>
+      <p class="tiny muted mt-3">AI disclosure: the starter Thumb mascot, seal designs, copy and Studio code were built by an AI operator under a human brief. The Studio is for humans to put their own mark on their own work. <a href="transparency.html">Read the full transparency note →</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div><a class="brand" href="index.html" aria-label="HANDMADE home"><img src="assets/brand/handmade-thumb-256.png" alt="" width="46" height="46" loading="lazy"><span class="brand-text">HANDMADE</span></a><p class="mt-2">AI can fake perfect. It can’t fake handmade.<br>A pre-launch culture coin for people who still make things.</p><p class="tiny" style="color:#a59889;">Built with AI as a tool. Accountable to a human. <a href="transparency.html" style="color:#e4d9cb;">Full disclosure →</a></p></div>
+      <div><h4>Explore</h4><div class="footer-links"><a href="manifesto.html">Manifesto</a><a href="studio.html">Human-Made Studio</a><a href="registry.html">Authorship Registry (testnet)</a><a href="launch.html">Launch plan &amp; metrics</a><a href="transparency.html">Transparency &amp; sources</a></div></div>
+      <div><h4>Official channels</h4><div class="footer-links"><a href="https://github.com/yahyahackedyouu/handmade" target="_blank" rel="noopener noreferrer">GitHub repository ↗</a><a href="https://github.com/yahyahackedyouu/handmade/discussions" target="_blank" rel="noopener noreferrer">GitHub Discussions ↗</a><a href="launch.html#verify">How to verify the contract</a><a href="transparency.html#security">Security &amp; wallet safety</a></div><p class="tiny mt-2" style="color:#a59889;">Only channels linked on this site or in the GitHub repo are official. Social handles will be listed here when active. We never DM first or ask for keys.</p></div>
+    </div>
+    <p class="footer-disclosure"><strong>Risk disclosure:</strong> HANDMADE is a pre-launch culture project and potential memecoin with no intrinsic value, no expected financial return and no revenue, yield or profit promise. Crypto assets are extremely volatile and you can lose all of your money. Nothing here is investment, legal or tax advice. The token is not live; planned parameters may change and will be finalized before launch. There is no legal entity or foundation behind this project; any bounty grants are discretionary, and recipients handle their own taxes.</p>
+    <div class="footer-bottom"><span>© <span data-year>2026</span> HANDMADE · human-made, warts and all.</span><span class="visitor-counter" data-visitor-count>Page views: loading…</span></div>
+  </div>
+</footer>
+<script src="js/config.js"></script>
+<script src="js/common.js"></script>
+<script src="assets/vendor/ethers.umd.min.js"></script>
+<script src="js/studio.js"></script>
+</body>
+</html>

@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Launch plan, gates &amp; live metrics — HANDMADE</title>
+  <meta name="description" content="The exact HANDMADE pre-launch plan: Clanker v5 fair launch on Base, 1B fixed supply, no team allocation, locked liquidity, launch gates, verification steps and honest live metrics.">
+  <meta name="theme-color" content="#f5ebdd">
+  <link rel="canonical" href="https://yahyahackedyouu.github.io/handmade/launch.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="HANDMADE launch plan — gates, not hype">
+  <meta property="og:description" content="Not live yet. Here is exactly what will be launched, what still has to be true, and how to verify it yourself.">
+  <meta property="og:image" content="https://yahyahackedyouu.github.io/handmade/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/brand/handmade-token-64.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="container topbar-inner">
+    <a class="brand" href="index.html" aria-label="HANDMADE home"><img src="assets/brand/handmade-thumb-256.png" alt="" width="46" height="46"><span class="brand-text">HANDMADE</span></a>
+    <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav">MENU</button>
+    <nav class="nav" id="site-nav" aria-label="Primary">
+      <a href="manifesto.html">Manifesto</a><a href="studio.html">Studio</a><a href="registry.html">Registry</a><a href="launch.html">Launch plan</a><a href="transparency.html">Transparency</a><a class="nav-cta" href="studio.html">Stamp your work →</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">← HANDMADE</a> / LAUNCH PLAN</div>
+      <div class="eyebrow orange"><span class="dot"></span> PRE-LAUNCH · NOT LIVE · NOTHING FOR SALE</div>
+      <h1 style="max-width:1050px;">Launch only when<br>it’s earned.</h1>
+      <p class="lead">Everything we plan to do, in what order, and what still has to be true before a human signs a mainnet transaction. No countdown timers. No fake urgency. No “stealth” deploy.</p>
+      <div class="hero-badge-row">
+        <span class="sticker orange">NO PRESALE</span>
+        <span class="sticker">NO TEAM ALLOCATION</span>
+        <span class="sticker pink">NO DEV BUY PLANNED</span>
+        <span class="sticker paper">HUMAN-SIGNED OR NOT AT ALL</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIVE METRICS -->
+  <section class="section-tight" id="metrics">
+    <div class="container">
+      <div class="metrics-shell" data-metrics-panel>
+        <div class="metrics-top"><span class="live-pill pre">PRE-LAUNCH · NOT LIVE</span><span style="font-size:12px;color:#c5b8a8;">DEXSCREENER + BLOCKSCOUT WHEN LIVE</span></div>
+        <div class="metrics-grid">
+          <div class="metric"><div class="label">Circulating market cap</div><div class="value" data-metric="mcap">$0</div><div class="sub" data-metric-sub="mcap">no token exists yet</div></div>
+          <div class="metric"><div class="label">FDV</div><div class="value" data-metric="fdv">$0</div><div class="sub" data-metric-sub="fdv">no token exists yet</div></div>
+          <div class="metric"><div class="label">Price</div><div class="value" data-metric="price">—</div><div class="sub" data-metric-sub="price">not trading</div></div>
+          <div class="metric"><div class="label">Liquidity</div><div class="value" data-metric="liquidity">$0</div><div class="sub" data-metric-sub="liquidity">no pool yet</div></div>
+          <div class="metric"><div class="label">24h volume</div><div class="value" data-metric="volume">$0</div><div class="sub" data-metric-sub="volume">no trades yet</div></div>
+          <div class="metric"><div class="label">Holders</div><div class="value" data-metric="holders">0</div><div class="sub" data-metric-sub="holders">no holders yet</div></div>
+          <div class="metric"><div class="label">Last updated</div><div class="value" data-metric="updated" style="font-size:1.05rem;">Not live</div><div class="sub" data-metric-sub="updated"></div></div>
+        </div>
+        <div class="metrics-empty">No mainnet token exists yet. This panel will populate automatically only after the official token address is published in the GitHub repository and added to <code>config.js</code>.</div>
+        <div class="metrics-note"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONFIG -->
+  <section class="section" id="config">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">PLANNED LAUNCH CONFIG</div>
+        <h2>The exact setup we’re preparing.</h2>
+        <p>Primary path: <strong>Clanker v5 on Base</strong>. Clanker is the established Base-native launch protocol with locked single-sided liquidity, fixed-supply tokens and anti-snipe mechanics. It does not need presale capital or a seed liquidity pool. Its trade tax is real and disclosed below.</p>
+      </div>
+
+      <div class="grid-2">
+        <div>
+          <table class="token-table">
+            <tbody>
+              <tr><th scope="row">Token</th><td>HANDMADE · <b>$HANDMADE</b> · 18 decimals</td></tr>
+              <tr><th scope="row">Chain</th><td>Base mainnet (chain ID 8453)</td></tr>
+              <tr><th scope="row">Supply</th><td><b>1,000,000,000</b> fixed. No mint, no owner, no pause, no blacklist, no upgrade.</td></tr>
+              <tr><th scope="row">Launch rail</th><td><b>Clanker v5</b> (primary). Backup: <b>Basepad v2</b> (0% transfer tax, 1% pool fee, 95% of fees to beneficiary). Direct Uniswap deployment is a last resort requiring seed liquidity.</td></tr>
+              <tr><th scope="row">Pool</th><td>Single-sided Uniswap v4 pool paired with native ETH, created by Clanker; liquidity locked by the protocol (cannot be withdrawn).</td></tr>
+              <tr><th scope="row">Swap tax (after launch window)</th><td><b>1% buy / 1% sell.</b> 0.5% of each trade goes to Clanker protocol; 0.5% is the creator share. ERC-20 transfers between wallets have 0% fee.</td></tr>
+              <tr><th scope="row">Launch-window fee</th><td>Anti-snipe ON: for the <b>first 20 seconds</b> after launch, the total swap fee starts at <b>99%</b> and decays to 1%. The extra anti-snipe portion goes to Clanker, not to HANDMADE. A creator buy would be exempt; no creator buy is planned.</td></tr>
+              <tr><th scope="row">Creator share</th><td>Planned: Clanker reward slot’s recipient <em>and</em> admin both set to a pre-published <b>2-of-3 bounty Safe</b> (at least one independent signer; names/address published before launch). Discretionary micro-grants, not yield or buyback; recipients pay their own taxes. Unspent funds on wind-down follow the published Safe charter and are never distributed to holders.</td></tr>
+              <tr><th scope="row">Allocations</th><td><b>0%</b> team, VC, advisors, presale or marketing wallet. No token reserved for the founder.</td></tr>
+              <tr><th scope="row">Launch buy / dev buy</th><td><b>None planned</b> — no pre-allocation and no deployer/Safe buy at launch. Anyone can trade on a public pool, so we cannot cryptographically prove whether an associated wallet buys later; any official wallet purchase would be disclosed on GitHub beforehand.</td></tr>
+              <tr><th scope="row">Anti-snipe mechanism</th><td>ON (Clanker first-20-seconds fee, described above). It discourages bots; it is not a guarantee against every bot. No fake volume will ever be used to “support” the chart.</td></tr>
+              <tr><th scope="row">Metadata</th><td>Token image = Thumb mascot; description + links point to this site and the GitHub repo; metadata edits disabled at launch if supported by the live config.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div>
+          <div class="card" style="background:var(--yellow);">
+            <div class="kicker">WHY THIS RAIL</div>
+            <h3>No presale. No seed capital. No insider bags.</h3>
+            <p>Clanker puts 100% of a fixed 1B supply into a single-sided pool and locks the liquidity. There is no token allocation to sell to you. The trade-offs are real and disclosed: a 1% swap tax on buys and sells after the launch window (0.5% to Clanker, 0.5% planned for the public bounty Safe), and a first-20-seconds anti-snipe fee that starts at 99% total and decays to 1%.</p>
+            <p><strong>ERC-20 transfer fee is 0%.</strong> Swap fees are taken at the DEX pool level, not on wallet-to-wallet transfers. Taxes reduce trading returns; this is not “free” trading.</p>
+          </div>
+          <div class="card mt-3" style="transform:rotate(0.6deg);">
+            <div class="kicker">BACKUP RAIL</div>
+            <h3>Basepad v2 — if Clanker is unavailable.</h3>
+            <p>Basepad v2 launches a plain fixed-supply ERC-20 with 100% of supply in a locked single-sided Uniswap v4 pool in one transaction. It supports a 1% pool fee with 95% routed to named beneficiaries and 5% to Basepad, with fees payable in ETH only (no token sell pressure). It is a newer platform, so we treat it as the backup, not the default.</p>
+            <p class="mb-0 tiny muted">Either way: final platform, addresses and parameters are published before launch. Any address posted earlier by anyone else is fake.</p>
+          </div>
+          <div class="callout warn mt-3">
+            <strong>Not live. Not an investment.</strong> A locked pool does not make a token valuable. Taxes reduce trader returns. You can lose everything you put in. Nothing here is financial advice.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GATES -->
+  <section class="section section-dark" id="gates">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow paper">GO / NO-GO GATES</div>
+        <h2>What’s done. What’s missing.</h2>
+        <p>An honest audit of launch readiness as of 23 December 2026. The mainnet launch is blocked until every red item is cleared by the human founder and the community gates are met.</p>
+      </div>
+      <div class="grid-2">
+        <div class="gate-box" style="color:var(--ink);">
+          <h3 style="color:var(--ink);">Built &amp; verified</h3>
+          <div class="gate-item"><span class="gate-box-icon done">✓</span><div><b>WEBSITE + STUDIO</b><p>Static site, free client-side stamping Studio, manifesto, registry UI, transparency page. No backend.</p></div></div>
+          <div class="gate-item"><span class="gate-box-icon done">✓</span><div><b>CONTRACTS WRITTEN + TESTED</b><p>Fixed-supply ownerless ERC-20 + ownerless Authorship Registry. 15 automated tests passing. Static analysis &amp; threat model documented.</p></div></div>
+          <div class="gate-item"><span class="gate-box-icon done">✓</span><div><b>BASE SEPOLIA TESTNET DEPLOY</b><p>Reference token &amp; registry live on Base Sepolia with verified source. Two sample entries attested. Testnet only — no real value.</p></div></div>
+          <div class="gate-item"><span class="gate-box-icon done">✓</span><div><b>OPEN-SOURCE REPO + MARKETING KIT</b><p>Public GitHub repo, launch runbook, brand assets, memes, sticker sheet, content calendar and outreach templates.</p></div></div>
+          <div class="gate-item"><span class="gate-box-icon done">✓</span><div><b>HONEST METRICS PIPELINE</b><p>Market panel wired to DexScreener + Blockscout; shows true zeros until a real token exists. No fake counters.</p></div></div>
+        </div>
+        <div class="gate-box" style="color:var(--ink);">
+          <h3 style="color:var(--ink);">Blocked / still required</h3>
+          <div class="gate-item"><span class="gate-box-icon blocked">!</span><div><b>FRESH MAINNET WALLET + BOUNTY SAFE</b><p>Only the human founder can create and fund these: a brand-new mainnet wallet (hardware wallet preferred) and a public 2-of-3 bounty Safe with at least one independent signer. Do not use any pre-existing or exposed wallet.</p></div></div>
+          <div class="gate-item"><span class="gate-box-icon blocked">!</span><div><b>MAINNET GAS + HUMAN SIGNATURE</b><p>The AI operator cannot sign mainnet transactions or spend funds. The founder must fund the fresh wallet with Base ETH for gas (budget a few dollars; the 23 Dec dry run estimated ~2.77M gas and the launch sends 0 ETH — verify live gas before signing). No seed liquidity is needed on Clanker.</p></div></div>
+          <div class="gate-item"><span class="gate-box-icon blocked">!</span><div><b>OFFICIAL SOCIAL CHANNELS</b><p>No social channels are linked yet and access needs the human founder’s credentials and verification. The founder should reserve consistent handles before promotion, then link them here and in the repo. GitHub Discussions is the only official community channel today.</p></div></div>
+          <div class="gate-item"><span class="gate-box-icon blocked">!</span><div><b>COMMUNITY &amp; REVIEW GATES (0 / 5 MET)</b><p>25+ distinct community-submitted stamps shared and reviewed by volunteer curators against published guidelines (human review, not cryptographic proof of non-AI origin) · 100+ genuinely engaged people · 3 volunteer reviewers/co-signers · final parameters and treasury address published 48h ahead · independent pre-flight review of the launch transaction.</p></div></div>
+          <div class="gate-item"><span class="gate-box-icon blocked">!</span><div><b>FINAL PRE-FLIGHT REVIEW</b><p>Re-run tests, re-run the Clanker launch dry run with the real Safe, check the simulation output, and publish the official token verification page before signing.</p></div></div>
+        </div>
+      </div>
+      <p class="tiny mt-3" style="color:#c9bdaf;">If the demand gates are not met, we do not “launch anyway and hope.” We keep shipping the free Studio, publishing real numbers, and iterating the hook. A delayed launch costs nothing; a dead launch burns trust.</p>
+    </div>
+  </section>
+
+  <!-- VERIFY -->
+  <section class="section" id="verify">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">VERIFY, DON’T TRUST</div>
+        <h2>How to check you’re buying the real thing.</h2>
+        <p>Scammers copy tickers, logos and websites within minutes of a launch. The only official contract address will be the one published here, on the homepage and in the GitHub repo at the same time after launch.</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Pre-launch address table</h3>
+          <div style="overflow-x:auto;">
+          <table class="doc-table" style="margin-bottom:0;min-width:620px;">
+            <thead><tr><th>Network</th><th>Contract</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Base mainnet</strong><br>Token</td><td><code>Not deployed yet</code></td><td><span class="sticker orange" style="transform:none;">DO NOT BUY ANY ADDRESS</span></td></tr>
+              <tr><td><strong>Base mainnet</strong><br>Authorship Registry</td><td><code>Not deployed yet</code></td><td>Planned after launch / founder approval</td></tr>
+              <tr><td><strong>Base Sepolia</strong><br>Reference token (testnet)</td><td><a href="https://sepolia.basescan.org/token/0x246A44e27e9D0C570af43F3aC3f857f246Ce2fa9" target="_blank" rel="noopener noreferrer"><code>0x246A44e27e9D0C570af43F3aC3f857f246Ce2fa9</code></a></td><td>Verified source · testnet only · no value · reference ERC-20</td></tr>
+              <tr><td><strong>Base Sepolia</strong><br>Authorship Registry (testnet)</td><td><a href="https://sepolia.basescan.org/address/0x7a26aa7F92fE225A27603A13E733189A540A7E30" target="_blank" rel="noopener noreferrer"><code>0x7a26aa7F92fE225A27603A13E733189A540A7E30</code></a></td><td>Testnet only · verified source · 2 sample entries</td></tr>
+            </tbody>
+          </table>
+          </div>
+          <p class="tiny muted mt-2 mb-0">Testnet tokens have no monetary value and are not the planned Clanker launch token. They exist to rehearse the contracts, UI and registry before real value is involved.</p>
+        </div>
+        <div class="card" style="background:var(--yellow);">
+          <h3>Seven checks before any buy</h3>
+          <ol style="font-size:20px;line-height:1.38;margin:0;padding-left:1.2em;">
+            <li><strong>Source of truth:</strong> the address appears on this site and the GitHub repo, identical. Never trust a reply, DM or “support” account.</li>
+            <li><strong>Verified source:</strong> the token page on Basescan shows verified Clanker/factory code.</li>
+            <li><strong>Name / supply:</strong> HANDMADE, 1,000,000,000 fixed supply, 18 decimals, no owner/mint/pause.</li>
+            <li><strong>Swap taxes:</strong> 1% buy / 1% sell after launch via Clanker; first 20 seconds start at 99% total and decay to 1%; ERC-20 transfers are 0%.</li>
+            <li><strong>Liquidity:</strong> full supply in the Clanker pool; locked by protocol, not by a promise.</li>
+            <li><strong>Treasury:</strong> reward recipient matches the published public bounty Safe.</li>
+            <li><strong>No urgency:</strong> nobody official will ever say “buy now or miss it.” If you feel rushed, close the tab.</li>
+          </ol>
+        </div>
+      </div>
+      <div class="callout orange mt-3"><strong>Scam warning:</strong> We will never DM you first, never ask for your seed phrase or private key, never run a presale or whitelist, and never ask you to “validate” a wallet. Anyone claiming otherwise is impersonating this project. Use a dedicated wallet and verify every address before signing anything.</div>
+    </div>
+  </section>
+
+  <!-- POST LAUNCH -->
+  <section class="section" style="background:var(--paper-2);border-top:3px solid var(--ink);border-bottom:3px solid var(--ink);" id="after">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">AFTER LAUNCH · IF IT HAPPENS</div>
+        <h2>What happens to the money, the fees and the noise.</h2>
+      </div>
+      <div class="grid-3">
+        <div class="card flat"><div class="kicker">TREASURY</div><h3>Every fee, in public.</h3><p>Planned: creator rewards accrue in ETH to a 2-of-3 public bounty Safe (at least one independent signer; address and signers published before launch). The Safe decides discretionary micro-grants, target $15–$50 each, logged with recipient, work and tx hash. Not yield, buyback or money owed to holders; recipients pay their own taxes. No ads, market makers or “influencer” retainers. We are a project, not a legal entity or foundation. On wind-down, unspent funds follow the published Safe charter and are never distributed to holders.</p></div>
+        <div class="card flat"><div class="kicker">HOLDER HEALTH</div><h3>Facts, not hopium.</h3><p>Weekly public snapshot: market cap, FDV, liquidity, 24h volume, holder count, top-10 non-LP concentration, unique contributors and total paid to makers. If the chart is red, we say it is red. If fees are $0, we say they are $0.</p></div>
+        <div class="card flat"><div class="kicker">30-DAY REVIEW</div><h3>We will know when to stop.</h3><p>If 30 days after launch there is no sustained community participation in the Studio, Registry or bounty reviews, we will publish a postmortem and wind down active token communications. The free Studio and Registry stay online as standalone tools. No “next chapter” cope, no pivot to something louder.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOUNDER CHECKLIST -->
+  <section class="section" id="founder">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">HUMAN FOUNDER CHECKLIST</div>
+        <h2>The exact steps to go live.</h2>
+        <p>This is the handoff. The AI operator prepares everything and does not sign mainnet transactions. The human founder reviews, creates the fresh wallet and public Safe, and executes the launch when the gates are met.</p>
+      </div>
+      <div class="card">
+        <ol style="font-size:20px;line-height:1.42;margin:0;padding-left:1.25em;">
+          <li><strong>Read the docs:</strong> <code>docs/LAUNCH_RUNBOOK.md</code> and <code>docs/SECURITY.md</code> in the GitHub repo.</li>
+          <li><strong>Create a fresh wallet</strong> (hardware wallet preferred) and a public 2-of-3 bounty Safe with at least one independent community signer. Publish the Safe address and signer identities before launch. Do not use any pre-existing or exposed wallet.</li>
+          <li><strong>Fund only gas:</strong> send a few dollars of Base ETH from a legitimate source. No presale, no seed liquidity. Triple-check the address.</li>
+          <li><strong>Run the dry run locally:</strong> <code>node scripts/clanker-launch.mjs</code> with <code>BOUNTY_SAFE_ADDRESS</code> set. Read the simulated token details, tax split, fee recipient, expected token address and current gas estimate. Confirm the fee slot’s admin and recipient both equal the published Safe.</li>
+          <li><strong>Check the community gates:</strong> 25+ curator-reviewed community stamp submissions, 100+ genuinely engaged people, 3 volunteer reviewers/co-signers, published guidelines and an independent pre-flight review, all evidenced with links in the GitHub Discussions. If not met: wait.</li>
+          <li><strong>Sign the launch</strong> only after publishing the final parameters, Safe address and signer list at least 48 hours ahead. Do not announce an exact second. Publish the official token address everywhere at the same moment.</li>
+          <li><strong>Update the site:</strong> set <code>token.address</code>, <code>token.poolAddress</code>, <code>launchStatus: "LIVE"</code> in <code>site/js/config.js</code>; deploy; verify the metrics panel reads real data.</li>
+          <li><strong>Post the first transparency ledger</strong> within 24 hours: contract, pool, treasury, fees, holder count — green or red.</li>
+        </ol>
+      </div>
+      <p class="tiny muted mt-3">Prototype only. Not legal, tax or investment advice. Jurisdictions differ; if you are unsure whether launching or buying a token is lawful for you, do not.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div><a class="brand" href="index.html" aria-label="HANDMADE home"><img src="assets/brand/handmade-thumb-256.png" alt="" width="46" height="46" loading="lazy"><span class="brand-text">HANDMADE</span></a><p class="mt-2">AI can fake perfect. It can’t fake handmade.<br>A pre-launch culture coin for people who still make things.</p><p class="tiny" style="color:#a59889;">Built with AI as a tool. Accountable to a human. <a href="transparency.html" style="color:#e4d9cb;">Full disclosure →</a></p></div>
+      <div><h4>Explore</h4><div class="footer-links"><a href="manifesto.html">Manifesto</a><a href="studio.html">Human-Made Studio</a><a href="registry.html">Authorship Registry (testnet)</a><a href="launch.html">Launch plan &amp; metrics</a><a href="transparency.html">Transparency &amp; sources</a></div></div>
+      <div><h4>Official channels</h4><div class="footer-links"><a href="https://github.com/yahyahackedyouu/handmade" target="_blank" rel="noopener noreferrer">GitHub repository ↗</a><a href="https://github.com/yahyahackedyouu/handmade/discussions" target="_blank" rel="noopener noreferrer">GitHub Discussions ↗</a><a href="launch.html#verify">How to verify the contract</a><a href="transparency.html#security">Security &amp; wallet safety</a></div><p class="tiny mt-2" style="color:#a59889;">Only channels linked on this site or in the GitHub repo are official. Social handles will be listed here when active. We never DM first or ask for keys.</p></div>
+    </div>
+    <p class="footer-disclosure"><strong>Risk disclosure:</strong> HANDMADE is a pre-launch culture project and potential memecoin with no intrinsic value, no expected financial return and no revenue, yield or profit promise. Crypto assets are extremely volatile and you can lose all of your money. Nothing here is investment, legal or tax advice. The token is not live; planned parameters may change and will be finalized before launch. There is no legal entity or foundation behind this project; any bounty grants are discretionary, and recipients handle their own taxes.</p>
+    <div class="footer-bottom"><span>© <span data-year>2026</span> HANDMADE · human-made, warts and all.</span><span class="visitor-counter" data-visitor-count>Page views: loading…</span></div>
+  </div>
+</footer>
+<script src="js/config.js"></script>
+<script src="js/common.js"></script>
+<script src="js/metrics.js"></script>
+</body>
+</html>
