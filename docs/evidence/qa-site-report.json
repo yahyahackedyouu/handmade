@@ -1,0 +1,83 @@
+[
+  {
+    "page": "index.html",
+    "status": 200,
+    "title": "HANDMADE — AI can fake perfect. It can't fake handmade.",
+    "h1": "AI can fake perfect. / It can’t fake / HANDMADE.",
+    "errors": [],
+    "failed": [],
+    "horizontalOverflow": null
+  },
+  {
+    "page": "manifesto.html",
+    "status": 200,
+    "title": "The Handmade Manifesto — HANDMADE",
+    "h1": "Perfect is generated. / Handmade is a decision.",
+    "errors": [],
+    "failed": [],
+    "horizontalOverflow": null
+  },
+  {
+    "page": "studio.html",
+    "status": 200,
+    "title": "The Human-Made Studio — Stamp your work free · HANDMADE",
+    "h1": "Slap a wobbly seal / on your own work.",
+    "errors": [],
+    "failed": [],
+    "horizontalOverflow": null
+  },
+  {
+    "page": "registry.html",
+    "status": 200,
+    "title": "The Authorship Registry — HANDMADE",
+    "h1": "The Authorship / Registry.",
+    "errors": [],
+    "failed": [],
+    "horizontalOverflow": null
+  },
+  {
+    "page": "launch.html",
+    "status": 200,
+    "title": "Launch plan, gates & live metrics — HANDMADE",
+    "h1": "Launch only when / it’s earned.",
+    "errors": [],
+    "failed": [],
+    "horizontalOverflow": null
+  },
+  {
+    "page": "transparency.html",
+    "status": 200,
+    "title": "Transparency, disclosures & sources — HANDMADE",
+    "h1": "The receipts, including the awkward ones.",
+    "errors": [],
+    "failed": [],
+    "horizontalOverflow": null
+  },
+  {
+    "page": "404.html",
+    "status": 200,
+    "title": "404 — this page wandered off · HANDMADE",
+    "h1": "This page wandered off.",
+    "errors": [],
+    "failed": [],
+    "horizontalOverflow": null
+  },
+  {
+    "page": "index.html (mobile 390px)",
+    "errors": [],
+    "failed": [],
+    "horizontalOverflow": null
+  },
+  {
+    "page": "studio.html (mobile 390px)",
+    "errors": [],
+    "failed": [],
+    "horizontalOverflow": null
+  },
+  {
+    "page": "launch.html (mobile 390px)",
+    "errors": [],
+    "failed": [],
+    "horizontalOverflow": null
+  }
+]

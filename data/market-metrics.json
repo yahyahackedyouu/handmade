@@ -1,0 +1,23 @@
+{
+  "project": "HANDMADE",
+  "fetchedAt": "2026-12-23T06:44:25.291Z",
+  "launchStatus": "PRE-LAUNCH",
+  "tokenAddress": null,
+  "mainnetLive": false,
+  "sources": [
+    "https://api.dexscreener.com/latest/dex/tokens/{address}",
+    "https://base.blockscout.com/api/v2/tokens/{address}"
+  ],
+  "metrics": {
+    "mcapUsd": 0,
+    "fdvUsd": 0,
+    "priceUsd": null,
+    "liquidityUsd": 0,
+    "volume24hUsd": 0,
+    "holders": 0,
+    "pairs": 0
+  },
+  "notes": [
+    "PRE-LAUNCH: no mainnet token exists. Market cap, FDV, liquidity, 24h volume and holders are genuinely zero. Not a quote or an estimate."
+  ]
+}

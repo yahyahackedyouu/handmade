@@ -1,0 +1,33 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="style.css">
+<style>
+  .banner { width: 1500px; height: 500px; }
+  .copy { position: absolute; left: 58px; top: 46px; width: 980px; }
+  .kicker { font-size: 18px; margin-bottom: 20px; }
+  h1 { font-family: "Marker"; font-size: 67px; line-height: 1.04; margin: 0; letter-spacing: -0.5px; }
+  h1 .handmade { color: var(--orange); -webkit-text-stroke: 1.5px var(--ink); paint-order: stroke fill; }
+  .sub { font-size: 30px; margin-top: 16px; line-height: 1.1; }
+  .foot { position: absolute; left: 58px; bottom: 34px; display: flex; align-items: center; gap: 18px; font-family: "Mono"; font-weight: 700; font-size: 17px; }
+  .foot .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--orange); }
+  .thumb { position: absolute; right: 36px; top: 36px; width: 430px; transform: rotate(4deg); filter: drop-shadow(10px 12px 0 rgba(23,20,17,0.12)); }
+  .sticker1 { right: 302px; top: 278px; transform: rotate(-8deg); font-size: 19px; background: var(--orange); color: var(--ink); }
+  .sticker2 { right: 74px; top: 420px; transform: rotate(4deg); font-size: 15px; background: var(--paper); }
+  .tape1 { top: -8px; right: 226px; transform: rotate(4deg); }
+  .tape2 { top: 122px; right: -42px; transform: rotate(82deg); background: rgba(255,92,53,0.75); }
+  .doodle-arrow { position: absolute; right: 470px; top: 198px; font-family: "Hand"; font-size: 28px; transform: rotate(-12deg); line-height: 0.95; text-align: right; }
+</style></head>
+<body>
+<div class="canvas banner grid grain">
+  <div class="tape tape1"></div><div class="tape tape2"></div>
+  <div class="copy">
+    <div class="kicker pill">PRE-LAUNCH · BASE · FAIR LAUNCH</div>
+    <h1>AI can fake perfect.<br>It can’t fake <span class="handmade">HANDMADE</span>.</h1>
+    <div class="sub hand">A fair-launch culture coin for people who still make things.<br>No presale. No team bag. No synthetic promises.</div>
+  </div>
+  <div class="foot"><span class="dot"></span> $HANDMADE <span>·</span> 1B FIXED SUPPLY <span>·</span> 0% TEAM <span>·</span> HUMAN-STAMPED</div>
+  <div class="doodle-arrow">made with<br>thumbs →</div>
+  <img class="thumb" src="../src/thumb.svg" alt="">
+  <div class="sticker sticker1">HUMAN-MADE,<br>WARTS AND ALL</div>
+  <div class="sticker sticker2">not financial advice. obviously.</div>
+</div>
+</body></html>

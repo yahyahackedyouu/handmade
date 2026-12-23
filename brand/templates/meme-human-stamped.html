@@ -1,0 +1,34 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="style.css">
+<style>
+  .canvas { width: 1080px; height: 1080px; }
+  .card { position: absolute; left: 70px; right: 70px; top: 58px; bottom: 216px; border: 6px dashed var(--ink); border-radius: 26px; background: #fbf5ea; box-shadow: 10px 12px 0 rgba(23,20,17,.14); transform: rotate(-1deg); }
+  .kicker { position: absolute; left: 58px; top: 48px; width: 550px; font-family: "Marker"; font-size: 66px; line-height: 1.0; }
+  .kicker span { color: var(--orange); }
+  .stamp { position: absolute; right: 36px; top: 40px; width: 232px; transform: rotate(11deg); opacity: .95; }
+  .body { position: absolute; left: 62px; top: 272px; width: 560px; font-size: 44px; line-height: 1.04; }
+  .body .under { text-decoration: underline; text-decoration-color: var(--orange); text-decoration-thickness: 7px; text-underline-offset: 5px; }
+  .thumb { position: absolute; left: 70px; bottom: 38px; width: 220px; transform: rotate(-6deg); }
+  .sig { position: absolute; left: 322px; bottom: 84px; right: 56px; }
+  .sig .line { border-bottom: 3px solid var(--ink); height: 38px; font-family: "Hand"; font-size: 36px; padding-left: 8px; }
+  .sig .lbl { font-family: "Mono"; font-weight: 700; font-size: 16px; margin-top: 6px; text-transform: uppercase; letter-spacing: .06em; }
+  .bottom { position: absolute; left: 70px; right: 70px; bottom: 46px; display: flex; justify-content: space-between; align-items: center; }
+  .bottom .fn { font-family: "Mono"; font-size: 17px; line-height: 1.48; max-width: 660px; }
+  .bottom .tag { font-family: "Marker"; font-size: 48px; transform: rotate(2deg); text-align: right; line-height: 1; }
+  .bottom .tag span { color: var(--orange); }
+</style></head>
+<body>
+<div class="canvas grid grain">
+  <div class="card">
+    <div class="kicker">CERTIFIED<br><span>HUMAN-STAMPED</span></div>
+    <img class="stamp" src="../exports/handmade-stamp.svg">
+    <div class="body">This post was made by a person who will <span class="under">answer for it.</span></div>
+    <img class="thumb" src="../src/thumb.svg">
+    <div class="sig"><div class="line">a real human, probably covered in ink</div><div class="lbl">Signed, not generated</div></div>
+  </div>
+  <div class="bottom">
+    <div class="fn">* Tools are allowed. Taste must be your own.<br>Mistakes included at no extra charge.<br>No vibes were outsourced in the making of this post.</div>
+    <div class="tag">$HANDMADE<br><span>human-made.</span></div>
+  </div>
+</div>
+</body></html>

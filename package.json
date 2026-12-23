@@ -1,0 +1,33 @@
+{
+  "name": "handmade-project",
+  "version": "1.0.0",
+  "private": true,
+  "description": "HANDMADE ($HANDMADE) - a fair-launch human-made culture coin on Base, with an on-chain creator attestation registry.",
+  "license": "MIT",
+  "scripts": {
+    "test": "hardhat test",
+    "compile": "hardhat compile",
+    "node": "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "deploy:baseSepolia": "hardhat run scripts/deploy.js --network baseSepolia",
+    "deploy:mainnet-guarded": "hardhat run scripts/deploy-mainnet-guarded.js --network base",
+    "launch:dry": "node scripts/clanker-launch.mjs",
+    "metrics": "node scripts/market-metrics.js",
+    "site:qa": "node scripts/qa-site.js",
+    "assets:logo": "node brand/build-logo.js",
+    "assets:promo": "node brand/render-templates.js"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "5.0.0",
+    "@openzeppelin/contracts": "5.6.1",
+    "clanker-sdk": "^5.1.1",
+    "dotenv": "17.2.3",
+    "gh-pages": "^6.3.0",
+    "hardhat": "2.30.0",
+    "opentype.js": "^2.0.2",
+    "playwright-core": "^1.66.1",
+    "sharp": "^0.35.6",
+    "solhint": "^6.2.5",
+    "viem": "^2.58.15"
+  }
+}

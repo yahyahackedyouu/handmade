@@ -1,0 +1,43 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="style.css">
+<style>
+  .canvas { width: 1080px; height: 1350px; background: #e9dcc8; }
+  .receipt { position: absolute; left: 80px; top: 48px; width: 920px; height: 1254px; background: #fcf7ee; box-shadow: 0 24px 50px rgba(23,20,17,.22); transform: rotate(-.8deg);
+    clip-path: polygon(0 0, 100% 0, 100% 97%, 96% 100%, 92% 97%, 88% 100%, 84% 97%, 80% 100%, 76% 97%, 72% 100%, 68% 97%, 64% 100%, 60% 97%, 56% 100%, 52% 97%, 48% 100%, 44% 97%, 40% 100%, 36% 97%, 32% 100%, 28% 97%, 24% 100%, 20% 97%, 16% 100%, 12% 97%, 8% 100%, 4% 97%, 0 100%); }
+  .head { text-align: center; padding-top: 44px; }
+  .head .mono { font-family: "Mono"; font-weight: 700; font-size: 20px; letter-spacing: .12em; }
+  .head h1 { font-family: "Marker"; font-size: 108px; line-height: 1; margin: 8px 0 6px; }
+  .head p { font-size: 30px; margin: 0; }
+  .dash { border-top: 3px dashed var(--ink); margin: 26px 56px; opacity: .75; }
+  .stat { display: flex; align-items: center; gap: 28px; padding: 4px 66px 12px; }
+  .stat .big { flex: 0 0 250px; font-family: "Marker"; font-size: 112px; line-height: 1; text-align: center; color: var(--orange); transform: rotate(-2deg); }
+  .stat:nth-of-type(2) .big { color: var(--ink); }
+  .stat .desc { font-size: 31px; line-height: 1.05; }
+  .stat .desc .src { display: block; font-family: "Mono"; font-weight: 700; font-size: 15px; margin-top: 8px; opacity: .65; letter-spacing: .01em; }
+  .mid { position: absolute; left: 86px; right: 86px; top: 786px; display: flex; align-items: center; gap: 24px; transform: rotate(-1.2deg); }
+  .mid .thumb { position: static; width: 128px; flex: 0 0 128px; transform: rotate(-6deg); }
+  .mid .msg { font-family: "Marker"; font-size: 35px; line-height: 1.02; }
+  .mid .msg span { background: linear-gradient(180deg, transparent 52%, var(--yellow) 52%, var(--yellow) 94%, transparent 94%); padding: 0 6px; }
+  .concl { position: absolute; left: 64px; right: 64px; bottom: 46px; text-align: center; }
+  .concl .line { font-family: "Marker"; font-size: 48px; line-height: 1.04; }
+  .concl .line span { color: var(--orange); }
+  .concl .stamp { display: inline-block; margin-top: 12px; background: var(--ink); color: var(--yellow); font-family: "Mono"; font-weight: 700; font-size: 20px; padding: 8px 16px; border-radius: 6px; transform: rotate(-1deg); }
+  .concl .fine { font-family: "Mono"; font-size: 11px; line-height: 1.4; margin-top: 11px; opacity: .7; }
+  .thumb { position: absolute; right: 76px; top: 54px; width: 150px; transform: rotate(8deg); }
+</style></head>
+<body>
+<div class="canvas grain">
+  <div class="receipt grid" style="background-size:36px 36px;">
+    <img class="thumb" src="../src/thumb.svg">
+    <div class="head"><div class="mono">HANDMADE RESEARCH DESK · DEC 2026</div><h1>RECEIPTS.</h1><p>Three numbers the timeline should tape to its fridge.</p></div>
+    <div class="dash"></div>
+    <div class="stat"><div class="big">53%</div><div class="desc">of US 18–24s now refuse to engage with AI-generated content — up from 43% in 2025.<span class="src">Bain &amp; Company year-end survey, reported 22 Dec 2026</span></div></div>
+    <div class="dash"></div>
+    <div class="stat"><div class="big">50%</div><div class="desc">of US consumers penalize creators for using AI in the core creative work — research and production support get far more leeway.<span class="src">Bain &amp; Company, Dec 2026 (US consumers; UK 43%)</span></div></div>
+    <div class="dash"></div>
+    <div class="stat"><div class="big">92%</div><div class="desc">of new pump.fun coins had no trade at all in their second hour. 49,643 launched in a single day.<span class="src">pumpdata.fun, Tuesday 22 Dec 2026 (UTC)</span></div></div>
+    <div class="mid"><img class="thumb" src="../src/thumb.svg"><div class="msg">Cheap to generate.<br><span>Rare to mean something.</span></div></div>
+    <div class="concl"><div class="line">Attention is rejecting synthetic.<br><span>The edge is being real.</span></div><div class="stamp">$HANDMADE · MAKE SOMETHING · STAMP IT · POST IT</div><div class="fine">Consumer sentiment about AI does not imply demand for any token. pump.fun is a Solana launchpad with different mechanics from Base/Clanker; most tokens fail on every venue, including this one. Sources: Bain &amp; Company (reported 21–22 Dec 2026); pumpdata.fun (22 Dec 2026).</div></div>
+  </div>
+</div>
+</body></html>

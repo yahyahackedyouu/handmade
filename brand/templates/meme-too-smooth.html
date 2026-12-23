@@ -1,0 +1,50 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="style.css">
+<style>
+  .canvas { width: 1080px; height: 1080px; }
+  .top { position: absolute; left: 46px; top: 38px; right: 46px; display: flex; justify-content: space-between; align-items: center; }
+  .top .pill { font-size: 18px; }
+  .top .num { font-family: "Mono"; font-weight: 700; font-size: 18px; }
+  .row { position: absolute; left: 46px; right: 46px; top: 112px; display: flex; gap: 24px; height: 620px; }
+  .panel { flex: 1; border: 5px solid var(--ink); border-radius: 22px; position: relative; overflow: hidden; box-shadow: 8px 9px 0 var(--ink); }
+  .left { background: linear-gradient(145deg, #bfd2ff 0%, #d9c7ff 42%, #ffd5ea 100%); }
+  .left .orb { position: absolute; left: 50%; top: 43%; width: 290px; height: 290px; transform: translate(-50%, -50%); border-radius: 50%;
+    background: radial-gradient(circle at 34% 30%, #ffffff 0 6%, #ffd7f2 15%, #8ea2ff 46%, #4c2bd8 72%, #1a1363 100%);
+    box-shadow: 0 0 70px rgba(124, 93, 255, .75), inset -22px -26px 60px rgba(0,0,0,.35); }
+  .left .gloss { position: absolute; left: 50%; top: 43%; width: 160px; height: 38px; transform: translate(-73%, -310%) rotate(-22deg); border-radius: 50%; background: rgba(255,255,255,.62); filter: blur(8px); }
+  .left .spark { position: absolute; font-size: 34px; color: white; text-shadow: 0 0 12px white; }
+  .left .caption { position: absolute; left: 26px; right: 26px; bottom: 24px; font-family: "Mono"; font-weight: 700; text-align: center; font-size: 25px; line-height: 1.35; }
+  .left .caption small { display: block; font-weight: 400; font-size: 19px; margin-top: 8px; opacity: .72; }
+  .right { background: var(--paper); }
+  .right .thumb { position: absolute; left: 50%; top: 43%; width: 360px; transform: translate(-50%, -55%) rotate(-7deg); }
+  .right .caption { position: absolute; left: 26px; right: 26px; bottom: 24px; text-align: center; font-size: 32px; line-height: 1.05; }
+  .right .caption small { display: block; font-family: "Mono"; font-weight: 700; font-size: 18px; margin-top: 8px; color: var(--orange); letter-spacing: .04em; }
+  .scribble { position: absolute; left: 20px; top: 16px; width: 100px; height: 100px; }
+  .bottom { position: absolute; left: 46px; right: 46px; bottom: 36px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+  .bottom h2 { font-family: "Marker"; font-size: 57px; line-height: 1.02; margin: 0; }
+  .bottom h2 span { color: var(--orange); }
+  .stampbox { flex: 0 0 170px; height: 120px; background: var(--yellow); border: 4px solid var(--ink); border-radius: 12px; box-shadow: 5px 6px 0 var(--ink); display: flex; flex-direction: column; align-items: center; justify-content: center; transform: rotate(4deg); font-family: "Mono"; font-weight: 700; }
+  .stampbox b { font-size: 24px; }
+  .stampbox span { font-size: 14px; margin-top: 5px; }
+</style></head>
+<body>
+<div class="canvas grid grain">
+  <div class="top"><span class="pill orange">THE STATE OF THE INTERNET · 2026</span><span class="num">fig. 1 of “please make it stop”</span></div>
+  <div class="row">
+    <div class="panel left">
+      <div class="orb"></div><div class="gloss"></div>
+      <div class="spark" style="left:74px;top:84px">✦</div><div class="spark" style="right:78px;top:132px;font-size:22px">✦</div><div class="spark" style="right:100px;top:420px;font-size:18px">✧</div>
+      <div class="caption">400 GPUs. $20/month.<br>Zero pulse.<small>SMOOTH™ · OPTIMIZED · FORGETTABLE</small></div>
+    </div>
+    <div class="panel right">
+      <svg class="scribble" viewBox="0 0 120 120" fill="none"><path d="M14 76 C20 38 52 18 78 26 C96 32 84 52 62 55 C40 58 26 76 46 88 C66 100 98 78 104 42" stroke="#FF5C35" stroke-width="9" stroke-linecap="round"/></svg>
+      <img class="thumb" src="../src/thumb.svg">
+      <div class="caption">One person. A dying marker.<br>4 minutes.<small>HAS PULSE · MADE WITH THUMBS</small></div>
+    </div>
+  </div>
+  <div class="bottom">
+    <h2>AI can fake perfect.<br>It can’t fake <span>HANDMADE</span>.</h2>
+    <div class="stampbox"><b>$HANDMADE</b><span>FAIR LAUNCH · BASE</span></div>
+  </div>
+</div>
+</body></html>

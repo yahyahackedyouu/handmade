@@ -1,0 +1,36 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="style.css">
+<style>
+  .canvas { width: 1080px; height: 1080px; background: #efe0ca; }
+  .sheet { position: absolute; left: 76px; top: 62px; width: 928px; height: 956px; background: #fbf5ea; border: 1px solid rgba(23,20,17,.25); transform: rotate(-1.4deg); box-shadow: 0 20px 40px rgba(23,20,17,.22), 0 2px 0 rgba(255,255,255,.8) inset; }
+  .rule { position: absolute; left: 52px; right: 52px; height: 2px; background: rgba(43,80,255,.22); }
+  .holes { position: absolute; left: 22px; top: 40px; bottom: 40px; width: 20px; background: radial-gradient(circle at 10px 10px, #d9cdbb 0 6px, transparent 7px) 0 0/20px 44px repeat-y; opacity: .9; }
+  .tape { top: -16px; left: 360px; width: 190px; transform: rotate(2deg); }
+  .line1 { position: absolute; left: 96px; top: 104px; font-family: "Marker"; font-size: 81px; line-height: 1; transform: rotate(-2deg); white-space: nowrap; }
+  .strike { position: relative; display: inline-block; }
+  .strike::after { content: ""; position: absolute; left: -10px; right: -12px; top: 55%; height: 13px; background: var(--orange); border-radius: 48% 52% 44% 56%; transform: rotate(-2deg); opacity: .95; }
+  .line2 { position: absolute; left: 110px; top: 226px; font-family: "Marker"; font-size: 108px; line-height: 1.07; transform: rotate(-1.5deg); white-space: nowrap; }
+  .line2 .hl { background: linear-gradient(180deg, transparent 50%, var(--yellow) 50%, var(--yellow) 92%, transparent 92%); padding: 0 10px; }
+  .note { position: absolute; left: 124px; top: 500px; width: 500px; font-size: 40px; line-height: 1.04; transform: rotate(-1.6deg); }
+  .note b { font-family: "Mono"; font-weight: 700; font-size: 22px; display: inline-block; background: var(--ink); color: var(--paper); padding: 4px 10px; border-radius: 8px; transform: rotate(1deg); margin-right: 6px; }
+  .thumb { position: absolute; right: 42px; top: 512px; width: 310px; transform: rotate(6deg); }
+  .arrow { position: absolute; left: 500px; top: 660px; width: 190px; height: 100px; transform: rotate(8deg); }
+  .footer { position: absolute; left: 96px; right: 82px; bottom: 62px; display: flex; align-items: flex-end; justify-content: space-between; }
+  .footer .big { font-family: "Marker"; font-size: 38px; transform: rotate(-1.5deg); white-space: nowrap; }
+  .footer .small { font-family: "Mono"; font-weight: 700; font-size: 16px; text-align: right; line-height: 1.4; white-space: nowrap; }
+  .stars { position: absolute; right: 74px; top: 74px; font-size: 66px; color: var(--orange); transform: rotate(8deg); }
+</style></head>
+<body>
+<div class="canvas grain">
+  <div class="sheet grid" style="background-size:34px 34px;">
+    <div class="holes"></div><div class="tape"></div>
+    <div class="stars">✦</div>
+    <div class="line1"><span class="strike">PERFECT</span> got cheap.</div>
+    <div class="line2">WEIRD is<br><span class="hl">SCARCE.</span></div>
+    <div class="note"><b>so…</b><br>make something badly today.<br>Your thumb is still a feature.</div>
+    <img class="thumb" src="../src/thumb.svg">
+    <svg class="arrow" viewBox="0 0 220 120" fill="none"><path d="M8 18 C64 20 108 42 166 60 M166 60 l-38 -28 M166 60 l-44 22" stroke="#171411" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div class="footer"><div class="big">human-made, warts and all.</div><div class="small">$HANDMADE<br>PRE-LAUNCH · BASE</div></div>
+  </div>
+</div>
+</body></html>

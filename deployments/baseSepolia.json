@@ -1,0 +1,26 @@
+{
+  "network": "baseSepolia",
+  "chainId": 84532,
+  "deployer": "0x60e4C4ABFBf42cf6A04C82eDA1f82B6170d40938",
+  "tokenRecipient": "0x60e4C4ABFBf42cf6A04C82eDA1f82B6170d40938",
+  "token": {
+    "address": "0x246A44e27e9D0C570af43F3aC3f857f246Ce2fa9",
+    "name": "HANDMADE",
+    "symbol": "HANDMADE",
+    "decimals": 18,
+    "totalSupply": "1000000000000000000000000000",
+    "txHash": "0xce302dcc1197bc47f26a40e5a6c3966665ade2d8e0803ac7ee50065439c2d222",
+    "blockNumber": 75423022,
+    "gasUsed": "548312",
+    "effectiveGasPriceWei": "6328125"
+  },
+  "registry": {
+    "address": "0x7a26aa7F92fE225A27603A13E733189A540A7E30",
+    "txHash": "0x561711ba9d5dac15e937ce1de0b3da2939519d4ad6eecf74a1265946a9457d76",
+    "blockNumber": 75423014,
+    "gasUsed": "756123",
+    "effectiveGasPriceWei": "6328125"
+  },
+  "deployedAt": "2026-12-23T06:14:36.321Z",
+  "note": "Testnet/reference deployment. Testnet tokens have no monetary value. The live Base token is planned via Clanker v5 (or fallback Basepad v2); see docs/TOKENOMICS.md."
+}

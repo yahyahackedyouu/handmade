@@ -1,0 +1,98 @@
+You are a senior smart-contract security auditor. Audit these two Solidity 0.8.28 contracts before real value is involved (currently Base Sepolia testnet only). Hunt for real issues only; be concise. Focus: access control/privileges (anyone able to steal, mint, pause, upgrade, delete, censor? is Registry ownerless and append-only with creator-only revoke?); logic errors (duplicate hashes incl. after revoke, id sequencing, zero hash, UTF-8 byte bounds, timestamp cast, storage/memory, events); DoS/griefing/spam tradeoffs; token fixed supply and standard ERC-20 behavior via OpenZeppelin 5.6.1; whether the claim 'Registry proves only that a wallet signed statement Y about hash Z at block time T, not authorship or AI-free status' is accurate; storing SHA-256 bytes32 directly; gas/UX notes. Output: (a) verdict, (b) numbered findings by severity Critical/High/Medium/Low/Info with function refs, (c) minimal concrete fixes if any, (d) what is safe to claim publicly about security. Do not invent issues; if none are critical say so. Context: Hardhat + OpenZeppelin 5.6.1, optimizer 200 runs, evmVersion cancun. Token is reference/backup; planned mainnet token uses Clanker v5 factory (1B fixed, locked pool, 1% tax). Registry intended for deployment as-is. CONTRACT 1 HandmadeToken.sol: pragma solidity 0.8.28;
+import {ERC20} from "@openzeppelin/contracts/token/ERC20/ERC20.sol";
+contract HandmadeToken is ERC20 {
+uint256 public constant MAX_SUPPLY = 1_000_000_000 ether;
+error ZeroRecipient();
+constructor(address recipient) ERC20("HANDMADE", "HANDMADE") {
+if (recipient == address(0)) revert ZeroRecipient();
+_mint(recipient, MAX_SUPPLY);
+}
+} CONTRACT 2 HandmadeRegistry.sol: pragma solidity 0.8.28;
+contract HandmadeRegistry {
+struct Entry {
+address creator;
+uint64 timestamp;
+bool revoked;
+bytes32 contentHash;
+string title;
+string medium;
+string statement;
+}
+uint256 public constant MAX_TITLE_BYTES = 80;
+uint256 public constant MAX_MEDIUM_BYTES = 32;
+uint256 public constant MAX_STATEMENT_BYTES = 280;
+uint256 public nextId = 1;
+mapping(uint256 => Entry) private _entries;
+mapping(bytes32 => uint256) private _hashToId;
+event Attested(
+uint256 indexed id,
+address indexed creator,
+bytes32 indexed contentHash,
+string title,
+string medium,
+string statement
+);
+event Revoked(uint256 indexed id, address indexed creator);
+error InvalidHash();
+error AlreadyAttested(bytes32 contentHash, uint256 existingId);
+error InvalidTitleLength();
+error InvalidMediumLength();
+error InvalidStatementLength();
+error EntryNotFound();
+error NotCreator();
+error AlreadyRevoked();
+function attest(
+bytes32 contentHash,
+string calldata title,
+string calldata medium,
+string calldata statement
+) external returns (uint256 id) {
+if (contentHash == bytes32(0)) revert InvalidHash();
+uint256 existing = _hashToId[contentHash];
+if (existing != 0) revert AlreadyAttested(contentHash, existing);
+uint256 titleLen = bytes(title).length;
+if (titleLen == 0 || titleLen > MAX_TITLE_BYTES) revert InvalidTitleLength();
+uint256 mediumLen = bytes(medium).length;
+if (mediumLen == 0 || mediumLen > MAX_MEDIUM_BYTES) revert InvalidMediumLength();
+uint256 statementLen = bytes(statement).length;
+if (statementLen == 0 || statementLen > MAX_STATEMENT_BYTES) revert InvalidStatementLength();
+id = nextId;
+nextId = id + 1;
+_entries[id] = Entry({
+creator: msg.sender,
+timestamp: uint64(block.timestamp),
+revoked: false,
+contentHash: contentHash,
+title: title,
+medium: medium,
+statement: statement
+});
+_hashToId[contentHash] = id;
+emit Attested(id, msg.sender, contentHash, title, medium, statement);
+}
+function revoke(uint256 id) external {
+Entry storage entry = _entries[id];
+if (entry.creator == address(0)) revert EntryNotFound();
+if (entry.creator != msg.sender) revert NotCreator();
+if (entry.revoked) revert AlreadyRevoked();
+entry.revoked = true;
+emit Revoked(id, msg.sender);
+}
+function getEntry(uint256 id) external view returns (Entry memory) {
+if (_entries[id].creator == address(0)) revert EntryNotFound();
+return _entries[id];
+}
+function verify(bytes32 contentHash)
+external
+view
+returns (uint256 id, address creator, uint64 timestamp, bool revoked)
+{
+id = _hashToId[contentHash];
+if (id == 0) return (0, address(0), 0, false);
+Entry storage entry = _entries[id];
+return (id, entry.creator, entry.timestamp, entry.revoked);
+}
+function totalEntries() external view returns (uint256) {
+return nextId - 1;
+}
+}

@@ -1,0 +1,50 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="style.css">
+<style>
+  @page { size: letter; margin: 0; }
+  body { background: #e7dac6; }
+  .canvas { width: 1275px; height: 1650px; background: #e7dac6; padding: 54px 58px; }
+  .head { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 22px; }
+  .head h1 { margin: 0; font-family: "Marker"; font-size: 63px; line-height: 1; }
+  .head .meta { font-family: "Mono"; font-weight: 700; font-size: 18px; text-align: right; line-height: 1.4; }
+  .sheet { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
+  .st { position: relative; height: 440px; border: 5px solid var(--ink); border-radius: 26px; overflow: hidden; box-shadow: 8px 9px 0 rgba(23,20,17,.18); background: #fbf5ea; display: flex; align-items: center; justify-content: center; text-align: center; }
+  .st .cut { position: absolute; inset: 13px; border: 3px dashed rgba(23,20,17,.45); border-radius: 17px; pointer-events: none; }
+  .s1 { background: var(--yellow); }
+  .s1 .thumb { width: 300px; transform: rotate(-5deg); filter: drop-shadow(7px 8px 0 rgba(23,20,17,.18)); }
+  .s1 .tagline { position: absolute; bottom: 24px; left: 0; right: 0; font-family: "Mono"; font-weight: 700; font-size: 20px; }
+  .s2 { background: var(--orange); }
+  .s2 .big { font-family: "Marker"; font-size: 75px; line-height: .93; padding: 0 30px 30px; }
+  .s2 .small { position: absolute; bottom: 34px; font-family: "Mono"; font-weight: 700; font-size: 20px; background: var(--ink); color: var(--yellow); padding: 7px 13px; border-radius: 6px; transform: rotate(-2deg); }
+  .s3 { background: #fbf5ea; }
+  .s3 .quote { font-family: "Marker"; font-size: 73px; line-height: .98; padding: 0 36px; }
+  .s3 .quote span { color: var(--orange); }
+  .s3 .sub { position: absolute; bottom: 28px; font-size: 29px; }
+  .s4 { background: var(--ink); color: var(--paper); }
+  .s4 .big { font-family: "Marker"; font-size: 116px; line-height: .9; color: var(--yellow); transform: rotate(-2deg); }
+  .s4 .sub { position: absolute; bottom: 30px; font-family: "Mono"; font-weight: 700; font-size: 21px; letter-spacing: .06em; }
+  .s4 .thumb { position: absolute; right: 26px; top: 24px; width: 100px; transform: rotate(8deg); }
+  .s5 { background: var(--paper); }
+  .s5 .big { font-family: "Marker"; font-size: 72px; line-height: .95; padding: 0 24px 28px; transform: rotate(-1.5deg); }
+  .s5 .big span { color: var(--blue); }
+  .s5 .sub { position: absolute; bottom: 32px; font-family: "Mono"; font-weight: 700; font-size: 18px; }
+  .s6 { background: var(--pink); }
+  .s6 .stampimg { width: 280px; transform: rotate(6deg); opacity: .95; margin-top: -42px; }
+  .s6 .sub { position: absolute; bottom: 30px; font-family: "Mono"; font-weight: 700; font-size: 16px; background: var(--paper); border: 3px solid var(--ink); padding: 6px 12px; border-radius: 7px; max-width: 520px; line-height: 1.3; }
+  .foot { display: flex; justify-content: space-between; margin-top: 24px; font-family: "Mono"; font-weight: 700; font-size: 17px; align-items: center; }
+  .foot .dot { width: 10px; height: 10px; background: var(--orange); border-radius: 50%; display: inline-block; margin-right: 8px; }
+</style></head>
+<body>
+<div class="canvas grid grain">
+  <div class="head"><h1>STICKER SHEET #001</h1><div class="meta">PRINT AT 100% · CUT ALONG DASHED LINES<br>HANDMADE · HUMAN-MADE, WARTS AND ALL</div></div>
+  <div class="sheet">
+    <div class="st s1"><div class="cut"></div><img class="thumb" src="../src/thumb.svg"><div class="tagline">THE THUMB HAS NO THOUGHTS. ONLY VIBES.</div></div>
+    <div class="st s2"><div class="cut"></div><div class="big">HUMAN-MADE,<br>WARTS AND ALL.</div><div class="small">$HANDMADE · PRE-LAUNCH</div></div>
+    <div class="st s3"><div class="cut"></div><div class="quote">“Perfect got cheap.<br><span>Weird is scarce.</span>”</div><div class="sub hand">— every artist with a dying marker</div></div>
+    <div class="st s4"><div class="cut"></div><img class="thumb" src="../src/thumb.svg"><div class="big">NO<br>NOTES.</div><div class="sub">JUST THUMBS · JUST INK · JUST PEOPLE</div></div>
+    <div class="st s5"><div class="cut"></div><div class="big">MADE WITH <span>THUMBS</span>,<br>NOT PROMPTS.</div><div class="sub">STAMP YOUR WORK FREE → HANDMADE STUDIO</div></div>
+    <div class="st s6"><div class="cut"></div><img class="stampimg" src="../exports/handmade-stamp.svg"><div class="sub">CERTIFIED HUMAN-STAMPED* (*TERMS: DON'T BE A BOT)</div></div>
+  </div>
+  <div class="foot"><span><span class="dot"></span>MAKE SOMETHING BADLY TODAY.</span><span>AI CAN FAKE PERFECT. IT CAN'T FAKE HANDMADE.</span></div>
+</div>
+</body></html>
