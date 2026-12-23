@@ -19,7 +19,7 @@
 | Liquidity / 24h volume | $0 / $0 | no pool exists |
 | Token holders | 0 | testnet holders excluded |
 | Website | Live (HTTP 200) | GitHub Pages, 7 pages; QA desktop + mobile passed, 0 console errors, 0 horizontal overflow |
-| Aggregate page loads | 80 at snapshot (growing) | Abacus counter; includes our own QA/Playwright loads, reloads, possible bots; not unique humans |
+| Aggregate page loads | 92 at snapshot (growing) | Abacus counter; includes our own QA/Playwright loads, reloads, possible bots; not unique humans |
 | GitHub stars / forks / watchers | 0 / 0 / 0 | new public repo |
 | Official seed Discussions | 3 | Start Here, Stamp Gallery, Launch Gates; 0 external replies at snapshot |
 | External community submissions | 0 | community gates 0/5 |

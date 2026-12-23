@@ -17,7 +17,7 @@
 | GitHub repo | https://github.com/yahyahackedyouu/handmade | public, MIT; Discussions enabled |
 | GitHub stars / forks / watchers | 0 / 0 / 0 | `gh repo view`, 23 Dec 2026 (new repo) |
 | GitHub Discussions | 3 seed threads by founder account | Start Here, Stamp Gallery, Launch Gates; **0 external replies** at snapshot |
-| Aggregate page loads (all site pages) | **80** at snapshot | Abacus counter `handmade-coin-2026/site-views`; includes our QA/Playwright loads, reloads and possible bots; **not unique humans** |
+| Aggregate page loads (all site pages) | **92** at snapshot | Abacus counter `handmade-coin-2026/site-views`; includes our QA/Playwright loads, reloads and possible bots; **not unique humans** |
 | X / Farcaster / Telegram / Discord | **not created / not linked** | No credentials/verification used; handles should be reserved by founder before promotion |
 | Studio downloads | not directly measured | Client-side only; no analytics on downloads. Do not invent a count. |
 | Community-submitted stamps | **0 verified external submissions** | 0/5 community gates met |
